@@ -11,13 +11,14 @@
 
 .navlogo {
     margin-top: 28px;
-    margin-left: 80px;
+    padding-left: 120px;
 }
 
 .navlink {
     display: flex;
     gap: 3rem;
     margin-top: 44px;
+    padding-right: 120px;
 }
 
 .navlink li {
@@ -41,7 +42,7 @@ a {
     width: 132px;
     border-style: none;
     border-radius: 12px;
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .navbutton button:hover {
